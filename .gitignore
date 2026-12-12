@@ -55,3 +55,30 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+
+# Visual Studio and build output
+.vs/
+bin/
+obj/
+
+# Restored NuGet packages (keep packages.config and project references)
+packages/
+
+# Per-user IDE settings
+*.user
+*.suo
+
+# Local secrets and signing keys
+vault/
+*.pfx
+
+# Local backups and temporary files
+backup_*/
+*.bak
+*.old
+*.orig
+*.rej
+*.log
+*.tmp
+*.cache
